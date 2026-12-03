@@ -1,0 +1,31 @@
+﻿prueba,resultado,detalle
+Programa completo: análisis léxico/sintáctico,APROBADA,sin errores
+Programa con punto y coma faltante,APROBADA,errores detectados: 1
+S01 — producto duplicado,APROBADA,esperado S01; detectado S01
+S02 — proveedor duplicado,APROBADA,esperado S02; detectado S02
+S03 — ID de operación duplicado,APROBADA,esperado S03; detectado S03
+S04 — nombre con tipo incorrecto,APROBADA,esperado S04; detectado S04
+S05 — nombre vacío,APROBADA,esperado S05; detectado S05
+S06 — precio no numérico,APROBADA,esperado S06; detectado S06
+S07 — precio no positivo,APROBADA,esperado S07; detectado S07
+S08 — stock inicial no entero,APROBADA,esperado S08; detectado S08
+S09 — stock inicial negativo,APROBADA,esperado S09; detectado S09
+S10 — referencia de proveedor con tipo incorrecto,APROBADA,esperado S10; detectado S10
+S11 — proveedor inexistente,APROBADA,esperado S11; detectado S11
+S12 — referencia de producto con tipo incorrecto,APROBADA,esperado S12; detectado S12
+S13 — producto inexistente,APROBADA,esperado S13; detectado S13
+S14 — cantidad no entera,APROBADA,esperado S14; detectado S14
+S15 — cantidad no positiva,APROBADA,esperado S15; detectado S15
+S16 — costo no numérico,APROBADA,esperado S16; detectado S16
+S17 — costo no positivo,APROBADA,esperado S17; detectado S17
+S18 — producto repetido en una venta,APROBADA,esperado S18; detectado S18
+S19 — stock insuficiente,APROBADA,esperado S19; detectado S19
+S20 — tipo incorrecto en filtro de producto,APROBADA,esperado S20; detectado S20
+S21 — producto inexistente en filtro,APROBADA,esperado S21; detectado S21
+Compilación semántica del programa válido,APROBADA,2 productos y 1 proveedores
+Generación de StoreLang-IR,APROBADA,"opcodes: DECLARE_PRODUCT, DECLARE_SUPPLIER, GENERATE_REPORT, REGISTER_PURCHASE, REGISTER_SALE"
+Ejecución de compras y ventas en SQLite,APROBADA,"stock final: {'P001': 57, 'P002': 4}; esperado P001=57 y P002=4"
+Cálculo del total de venta,APROBADA,total V001=17.3; esperado 17.30
+Consultas de reportes y filtros,APROBADA,reportes generados=4; filtro categoría=2 productos; filtro producto=1 registro
+Registro de sentencias SQL parametrizadas,APROBADA,20 sentencias registradas
+Rollback ante fallo de ejecución,APROBADA,la transacción no dejó datos parciales

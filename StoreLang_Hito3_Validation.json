@@ -1,0 +1,162 @@
+{
+  "summary": {
+    "total": 30,
+    "aprobadas": 30,
+    "fallidas": 0,
+    "porcentaje_aprobacion": 100.0,
+    "errores_semanticos_probados": 21,
+    "errores_semanticos_totales": 21
+  },
+  "tests": [
+    {
+      "prueba": "Programa completo: análisis léxico/sintáctico",
+      "resultado": "APROBADA",
+      "detalle": "sin errores"
+    },
+    {
+      "prueba": "Programa con punto y coma faltante",
+      "resultado": "APROBADA",
+      "detalle": "errores detectados: 1"
+    },
+    {
+      "prueba": "S01 — producto duplicado",
+      "resultado": "APROBADA",
+      "detalle": "esperado S01; detectado S01"
+    },
+    {
+      "prueba": "S02 — proveedor duplicado",
+      "resultado": "APROBADA",
+      "detalle": "esperado S02; detectado S02"
+    },
+    {
+      "prueba": "S03 — ID de operación duplicado",
+      "resultado": "APROBADA",
+      "detalle": "esperado S03; detectado S03"
+    },
+    {
+      "prueba": "S04 — nombre con tipo incorrecto",
+      "resultado": "APROBADA",
+      "detalle": "esperado S04; detectado S04"
+    },
+    {
+      "prueba": "S05 — nombre vacío",
+      "resultado": "APROBADA",
+      "detalle": "esperado S05; detectado S05"
+    },
+    {
+      "prueba": "S06 — precio no numérico",
+      "resultado": "APROBADA",
+      "detalle": "esperado S06; detectado S06"
+    },
+    {
+      "prueba": "S07 — precio no positivo",
+      "resultado": "APROBADA",
+      "detalle": "esperado S07; detectado S07"
+    },
+    {
+      "prueba": "S08 — stock inicial no entero",
+      "resultado": "APROBADA",
+      "detalle": "esperado S08; detectado S08"
+    },
+    {
+      "prueba": "S09 — stock inicial negativo",
+      "resultado": "APROBADA",
+      "detalle": "esperado S09; detectado S09"
+    },
+    {
+      "prueba": "S10 — referencia de proveedor con tipo incorrecto",
+      "resultado": "APROBADA",
+      "detalle": "esperado S10; detectado S10"
+    },
+    {
+      "prueba": "S11 — proveedor inexistente",
+      "resultado": "APROBADA",
+      "detalle": "esperado S11; detectado S11"
+    },
+    {
+      "prueba": "S12 — referencia de producto con tipo incorrecto",
+      "resultado": "APROBADA",
+      "detalle": "esperado S12; detectado S12"
+    },
+    {
+      "prueba": "S13 — producto inexistente",
+      "resultado": "APROBADA",
+      "detalle": "esperado S13; detectado S13"
+    },
+    {
+      "prueba": "S14 — cantidad no entera",
+      "resultado": "APROBADA",
+      "detalle": "esperado S14; detectado S14"
+    },
+    {
+      "prueba": "S15 — cantidad no positiva",
+      "resultado": "APROBADA",
+      "detalle": "esperado S15; detectado S15"
+    },
+    {
+      "prueba": "S16 — costo no numérico",
+      "resultado": "APROBADA",
+      "detalle": "esperado S16; detectado S16"
+    },
+    {
+      "prueba": "S17 — costo no positivo",
+      "resultado": "APROBADA",
+      "detalle": "esperado S17; detectado S17"
+    },
+    {
+      "prueba": "S18 — producto repetido en una venta",
+      "resultado": "APROBADA",
+      "detalle": "esperado S18; detectado S18"
+    },
+    {
+      "prueba": "S19 — stock insuficiente",
+      "resultado": "APROBADA",
+      "detalle": "esperado S19; detectado S19"
+    },
+    {
+      "prueba": "S20 — tipo incorrecto en filtro de producto",
+      "resultado": "APROBADA",
+      "detalle": "esperado S20; detectado S20"
+    },
+    {
+      "prueba": "S21 — producto inexistente en filtro",
+      "resultado": "APROBADA",
+      "detalle": "esperado S21; detectado S21"
+    },
+    {
+      "prueba": "Compilación semántica del programa válido",
+      "resultado": "APROBADA",
+      "detalle": "2 productos y 1 proveedores"
+    },
+    {
+      "prueba": "Generación de StoreLang-IR",
+      "resultado": "APROBADA",
+      "detalle": "opcodes: DECLARE_PRODUCT, DECLARE_SUPPLIER, GENERATE_REPORT, REGISTER_PURCHASE, REGISTER_SALE"
+    },
+    {
+      "prueba": "Ejecución de compras y ventas en SQLite",
+      "resultado": "APROBADA",
+      "detalle": "stock final: {'P001': 57, 'P002': 4}; esperado P001=57 y P002=4"
+    },
+    {
+      "prueba": "Cálculo del total de venta",
+      "resultado": "APROBADA",
+      "detalle": "total V001=17.3; esperado 17.30"
+    },
+    {
+      "prueba": "Consultas de reportes y filtros",
+      "resultado": "APROBADA",
+      "detalle": "reportes generados=4; filtro categoría=2 productos; filtro producto=1 registro"
+    },
+    {
+      "prueba": "Registro de sentencias SQL parametrizadas",
+      "resultado": "APROBADA",
+      "detalle": "20 sentencias registradas"
+    },
+    {
+      "prueba": "Rollback ante fallo de ejecución",
+      "resultado": "APROBADA",
+      "detalle": "la transacción no dejó datos parciales"
+    }
+  ]
+}

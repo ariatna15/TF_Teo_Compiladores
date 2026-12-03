@@ -1,0 +1,77 @@
+{
+  "language": "StoreLang",
+  "ir_name": "StoreLang-IR",
+  "ir_version": 1,
+  "instructions": [
+    {
+      "opcode": "DECLARE_PRODUCT",
+      "product_id": "P001",
+      "name": "Arroz",
+      "price": "4.50",
+      "category": "Abarrotes",
+      "initial_stock": 10
+    },
+    {
+      "opcode": "DECLARE_PRODUCT",
+      "product_id": "P002",
+      "name": "Azucar",
+      "price": "3.80",
+      "category": "Abarrotes",
+      "initial_stock": 5
+    },
+    {
+      "opcode": "DECLARE_SUPPLIER",
+      "supplier_id": "PR01",
+      "name": "Distribuidora Lima",
+      "contact": "987654321"
+    },
+    {
+      "opcode": "REGISTER_PURCHASE",
+      "purchase_id": "C001",
+      "supplier_id": "PR01",
+      "product_id": "P001",
+      "quantity": 50,
+      "unit_cost": "3.20"
+    },
+    {
+      "opcode": "REGISTER_SALE",
+      "sale_id": "V001",
+      "items": [
+        {
+          "product_id": "P001",
+          "quantity": 3
+        },
+        {
+          "product_id": "P002",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "opcode": "GENERATE_REPORT",
+      "report_type": "stock",
+      "filter": null
+    },
+    {
+      "opcode": "GENERATE_REPORT",
+      "report_type": "ventas",
+      "filter": null
+    },
+    {
+      "opcode": "GENERATE_REPORT",
+      "report_type": "productos",
+      "filter": {
+        "field": "categoria",
+        "value": "Abarrotes"
+      }
+    },
+    {
+      "opcode": "GENERATE_REPORT",
+      "report_type": "stock",
+      "filter": {
+        "field": "producto",
+        "value": "P001"
+      }
+    }
+  ]
+}
